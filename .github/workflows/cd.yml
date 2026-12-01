@@ -98,7 +98,7 @@ jobs:
       url: ${{ github.server_url }}/${{ github.repository }}/releases/tag/v${{ needs.preparar.outputs.versao }}
     steps:
       - name: Baixar pacote aprovado
-        uses: actions/download-artifact@v4
+        uses: actions/download-artifact@v8
         with:
           name: pacote-${{ needs.preparar.outputs.versao }}
 
